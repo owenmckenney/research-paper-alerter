@@ -10,7 +10,6 @@ IEEE Transactions on Human-Machine Systems
 Mechatronics
 Mechanism and Machine Theory
 Industrial Robot: the International Journal of Robotics Research and Application
-International Journal of Advanced Robotic Systems
 Frontiers in Robotics and AI
 IEEE International Conference on Robotics and Automation (ICRA)
 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
@@ -23,10 +22,9 @@ IEEE/ASME International Conference on Advanced Intelligent Mechatronics
 International Conference on Climbing and Walking Robots (CLAWAR)
 IEEE International Symposium on Safety, Security, and Rescue Robotics (SSRR)
 International Conference on Humanoid Robots (Humanoids)
-Dynamic Walking (DW) 
+Dynamic Walking (DW)
 Legged Robots Workshop
 IEEE Sensors Journal
-Sensors
 Sensors and Actuators A: Physical
 Sensors and Actuators B: Chemical
 Journal of Sensors
@@ -70,7 +68,6 @@ International Conference on Advanced Manufacturing and Automation (ICAMA)
 Bioinspiration & Biomimetics
 Journal of Bionic Engineering
 Nature Biomimetics
-Biomimetics
 Journal of Experimental Biology
 IEEE Transactions on Cognitive and Developmental Systems
 Soft Matter
