@@ -32,6 +32,6 @@ def build_html(papers: list):
         title = paper.get("title")
         url = paper.get("url")
         keywords = paper.get("matched_keyword")
-        items.append(f'<li style="margin-bottom: 1em">{title}<br>&nbsp;&nbsp;&nbsp;&nbsp;{url}&nbsp;&nbsp;&nbsp;&nbsp;({keywords})</li>')
+        items.append(f'<li style="margin-bottom: 1em">{title}<br>&nbsp;&nbsp;&nbsp;&nbsp;{url}&nbsp;&nbsp;&nbsp;&nbsp;<b>({keywords})</b></li>')
 
     return "<ol>\n" + "\n".join(items) + "\n</ol>"
