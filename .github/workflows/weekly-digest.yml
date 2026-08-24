@@ -2,7 +2,7 @@ name: Weekly Paper Digest
 
 on:
   schedule:
-    - cron: "0 13 * * 1"  # Mondays 13:00 UTC
+    - cron: "0 09 * * 0"  # Mondays 13:00 UTC
   workflow_dispatch:
 
 jobs:
