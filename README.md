@@ -1,0 +1,1 @@
+Sends a weekly email containing relevant, newly-published research papers given a set of keywords and a list of authors. 
