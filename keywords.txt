@@ -1,0 +1,20 @@
+Bio-inspired, flow sensing
+Biomimetic, flow sensing
+Reinforcement learning, flow control
+Flow field reconstruction
+UAV, flow sensing
+Aerial robot, flow sensing
+Underwater robot, turbulent flow
+Microswimmer, turbulent flow
+Physics-informed neural networks, fluid mechanics
+Physics-informed neural networks, flow reconstruction
+Physics-informed neural networks, sparse sensor measurements
+Whisker-inspired sensors
+Bio-inspired, flow control
+Feather-inspired, flow control
+Hydrodynamic sensing
+Hydrodynamic perception
+Machine learning for fluid dynamics
+Artificial lateral line systems
+Gust and wind estimation
+Aerodynamic stall and flow separation

@@ -1,0 +1,182 @@
+IEEE Transactions on Robotics (T-RO)
+International Journal of Robotics Research (IJRR)
+IEEE Robotics and Automation Letters (RA-L)
+Robotica
+Journal of Field Robotics (JFR)
+Autonomous Robots
+IEEE Transactions on Automation Science and Engineering
+IEEE Transactions on Control Systems Technology
+IEEE Transactions on Human-Machine Systems
+Mechatronics
+Mechanism and Machine Theory
+Industrial Robot: the International Journal of Robotics Research and Application
+International Journal of Advanced Robotic Systems
+Frontiers in Robotics and AI
+IEEE International Conference on Robotics and Automation (ICRA)
+IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+Robotics: Science and Systems (RSS)
+International Symposium on Robotics Research (ISRR)
+IEEE International Conference on Manipulation, Automation and Robotics at Small Scales (MARSS)
+International Conference on Robot Vision and Control (VROC)
+International Conference on Advanced Intelligent Mechatronics (AIM)
+IEEE/ASME International Conference on Advanced Intelligent Mechatronics
+International Conference on Climbing and Walking Robots (CLAWAR)
+IEEE International Symposium on Safety, Security, and Rescue Robotics (SSRR)
+International Conference on Humanoid Robots (Humanoids)
+Dynamic Walking (DW) 
+Legged Robots Workshop
+IEEE Sensors Journal
+Sensors
+Sensors and Actuators A: Physical
+Sensors and Actuators B: Chemical
+Journal of Sensors
+Sensor Letters
+IEEE Transactions on Instrumentation and Measurement
+IEEE Transactions on Magnetics
+Smart Materials and Structures
+Journal of Micromechanics and Microengineering
+Biomedical Microdevices
+IEEE Transactions on Biomedical Engineering
+Nanotechnology
+ACS Nano
+IEEE Sensors Conference
+Transducers
+SPIE Optics + Photonics
+IEEE International Symposium on Inertial Sensors and Systems (ISISS)
+International Symposium on Olfaction and Electronic Nose (ISOEN)
+Journal of Mechanical Design
+Journal of Mechanical Engineering Science
+Mechanical Engineering Journal
+Proceedings of the Institution of Mechanical Engineers Part C
+Proceedings of the Institution of Mechanical Engineers Part K
+International Journal of Mechanical Sciences
+Mechanism and Machine Theory
+Journal of Engineering Mechanics
+Journal of Dynamic Systems, Measurement, and Control
+Journal of Vibration and Acoustics
+Applied Mechanics Reviews
+International Journal of Engineering Science
+Smart Materials and Structures
+Journal of Intelligent Material Systems and Structures
+Composite Structures
+Materials and Design
+Journal of Manufacturing Systems
+ASME International Design Engineering Technical Conferences (IDETC)
+ASME Annual Conference (International Mechanical Engineering Congress & Exposition - IMECE)
+World Congress of Biomechanics (WCB)
+International Conference on Engineering Mechanics
+ASME Dynamic Systems and Control Conference (DSCC)
+International Conference on Advanced Manufacturing and Automation (ICAMA)
+Bioinspiration & Biomimetics
+Journal of Bionic Engineering
+Nature Biomimetics
+Biomimetics
+Journal of Experimental Biology
+IEEE Transactions on Cognitive and Developmental Systems
+Soft Matter
+ACS Biomaterials Science & Engineering
+Advanced Functional Materials
+Advanced Materials
+IEEE International Conference on Biomimetic and Biohybrid Systems (Living Machines)
+Robotics Science and Systems (RSS)
+International Conference on Simulation of Adaptive Behavior (SAB)
+CLAWAR
+Dynamic Walking
+Society for Integrative and Comparative Biology (SICB) Annual Meeting
+IEEE International Conference on Biomedical Robotics and Biomechatronics (BioRob)
+International Symposium on Adaptive Motion of Animals and Machines (AMAM)
+Workshop on Bio-inspired Robotics
+IEEE Transactions on Automatic Control
+Automatica
+IEEE Control Systems Magazine
+Journal of Guidance, Control, and Dynamics
+International Journal of Robust and Nonlinear Control
+Control Engineering Practice
+IEEE Transactions on Control of Network Systems
+Conference on Decision and Control (CDC)
+American Control Conference (ACC)
+European Control Conference (ECC)
+IFAC World Congress
+IFAC Conference on Analysis and Control of Chaotic Systems
+International Journal of Computer Vision (IJCV)
+IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)
+IEEE Transactions on Image Processing
+Journal of Machine Learning Research (JMLR)
+Neural Networks
+IEEE Transactions on Neural Networks and Learning Systems
+IEEE Robotics and Automation Letters
+IEEE Conference on Computer Vision and Pattern Recognition (CVPR)
+International Conference on Computer Vision (ICCV)
+European Conference on Computer Vision (ECCV)
+International Conference on Learning Representations (ICLR)
+Neural Information Processing Systems (NeurIPS)
+International Conference on Machine Learning (ICML)
+AAAI Conference on Artificial Intelligence
+International Joint Conference on Artificial Intelligence (IJCAI)
+Journal of Micro-Bio Robotics
+Microelectronic Engineering
+Journal of Micromechanics and Microengineering
+IEEE Transactions on Nanotechnology
+Nanotechnology
+Advanced Robotics
+IEEE International Conference on Micro Electro Mechanical Systems (MEMS)
+Transducers
+International Conference on Manipulation, Automation and Robotics at Small Scales (MARSS)
+Soft Robotics
+Advanced Intelligent Systems
+Soft Matter
+Advanced Materials
+ACS Applied Materials & Interfaces
+Polymer
+Composites Science and Technology
+IEEE International Conference on Soft Robotics (RoboSoft)
+International Conference on Reconfigurable Mechanisms and Robots (ReMAR)
+Journal of Experimental Biology
+Journal of Biomechanics
+Gait & Posture
+Journal of Biomechanical Engineering
+Biological Cybernetics
+IEEE Transactions on Biomedical Engineering
+American Society of Biomechanics Conference
+International Society of Biomechanics Congress
+World Congress of Biomechanics
+Dynamic Walking
+Science Robotics
+Nature Machine Intelligence
+Nature Communications
+PLOS ONE
+Science
+Nature
+Proceedings of the National Academy of Sciences (PNAS)
+arXiv.org (cs.RO, cs.SY, physics.mech-ph, q-bio sections)
+arXiv (Cornell University)
+bioRxiv
+Journal of Fluid Mechanics
+Physics of Fluids
+AIAA Journal
+Experiments in Fluids
+Bioinspiration & Biomimetics
+Journal of The Royal Society Interface
+Journal of Experimental Biology
+Proceedings of the Royal Society A
+Progress in Aerospace Sciences
+Computers & Fluids
+Aeronautical Journal
+International Journal of Aeronautical and Space Sciences
+Meccanica
+IEEE Transactions on Aerospace and Electronic Systems
+International Journal of Fluid Mechanics Research
+AIAA SciTech Forum
+AIAA Aerospace Sciences Meeting
+International Conference on Unmanned Aircraft Systems (ICUAS)
+American Helicopter Society (AHS) Forum
+Micro Air Vehicle Conference and Flight Competition (MAV)
+AIAA Flow Control and Combustion Conference
+American Physical Society Division of Fluid Dynamics Meeting (APS-DFD)
+International Congress of Biomechanics
+ECCOMAS Congress
+International Conference on Computational Fluid Dynamics (ICCFD)
+ASME Fluids Engineering Division Summer Meeting
+International Symposium on Adaptive Motion of Animals and Machines (AMAM)
+Society for Integrative and Comparative Biology (SICB) Annual Meeting
+European Fluid Mechanics Conference
