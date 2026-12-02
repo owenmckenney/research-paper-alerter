@@ -27,7 +27,7 @@ S2_API_KEY = os.environ.get("S2_API_KEY")
 OPENALEX_MAILTO = os.environ.get("OPENALEX_MAILTO")
 
 # OpenAlex now meters requests: without a key, the free daily budget is shared by everyone on the
-# same IP (GitHub Actions runners included). Free keys: https://help.openalex.org/api/authentication/
+# same IP (GitHub Actions runners included). Free keys: https://openalex.org/settings/api-key
 OPENALEX_API_KEY = os.environ.get("OPENALEX_API_KEY")
 
 # Claude API key for claude_screen.py; screening is skipped (all papers sent) when unset

@@ -97,13 +97,16 @@ def _fetch_works(filter_value: str, sort: str = "publication_date:desc"):
     if config.OPENALEX_MAILTO:
         params["mailto"] = config.OPENALEX_MAILTO
 
+    # sent as a header, not ?api_key=, so the key never shows up in a logged request URL
+    headers = {}
+
     if config.OPENALEX_API_KEY:
-        params["api_key"] = config.OPENALEX_API_KEY
+        headers["Authorization"] = f"Bearer {config.OPENALEX_API_KEY}"
 
     response = None
 
     for attempt in range(MAX_RETRIES):
-        response = requests.get(SEARCH_URL, params=params, timeout=30)
+        response = requests.get(SEARCH_URL, params=params, headers=headers, timeout=30)
 
         if response.status_code == 429:
             retry_after = response.headers.get("Retry-After")
