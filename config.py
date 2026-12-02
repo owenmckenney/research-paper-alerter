@@ -19,6 +19,12 @@ AUTHORS_FILE = "authors.txt"
 # file listing accepted publication venues, one per line
 VENUES_FILE = "paper_venues.txt"
 
+# file mapping each venue to its RSS feed URL (used by fetch_papers_RSS.py)
+FEEDS_FILE = "venue_feeds.txt"
+
+# IDs of papers already emailed, so RSS items aren't sent twice (written by fetch_papers_RSS.mark_seen)
+SEEN_FILE = "seen_papers.txt"
+
 # Semantic Scholar API key is optional for low request volume
 S2_API_KEY = os.environ.get("S2_API_KEY")
 

@@ -1,0 +1,124 @@
+# RSS/Atom feed for each venue in paper_venues.txt, used by fetch_papers_RSS.py
+# Format: venue name exactly as written in paper_venues.txt | feed URL
+# A venue may have several lines (several feeds). Venues with no line here are skipped and logged.
+
+# --- IEEE (ieeexplore TOC feeds) ---
+IEEE Transactions on Robotics (T-RO) | https://ieeexplore.ieee.org/rss/TOC8860.XML
+IEEE Robotics and Automation Letters (RA-L) | https://ieeexplore.ieee.org/rss/TOC7083369.XML
+IEEE Robotics and Automation Letters | https://ieeexplore.ieee.org/rss/TOC7083369.XML
+IEEE Transactions on Automation Science and Engineering | https://ieeexplore.ieee.org/rss/TOC8856.XML
+IEEE Transactions on Control Systems Technology | https://ieeexplore.ieee.org/rss/TOC87.XML
+IEEE Transactions on Human-Machine Systems | https://ieeexplore.ieee.org/rss/TOC6221037.XML
+IEEE Sensors Journal | https://ieeexplore.ieee.org/rss/TOC7361.XML
+IEEE Transactions on Instrumentation and Measurement | https://ieeexplore.ieee.org/rss/TOC19.XML
+IEEE Transactions on Magnetics | https://ieeexplore.ieee.org/rss/TOC20.XML
+IEEE Transactions on Biomedical Engineering | https://ieeexplore.ieee.org/rss/TOC10.XML
+IEEE Transactions on Cognitive and Developmental Systems | https://ieeexplore.ieee.org/rss/TOC7274989.XML
+IEEE Transactions on Automatic Control | https://ieeexplore.ieee.org/rss/TOC9.XML
+IEEE Control Systems Magazine | https://ieeexplore.ieee.org/rss/TOC5488303.XML
+IEEE Transactions on Control of Network Systems | https://ieeexplore.ieee.org/rss/TOC6509490.XML
+IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI) | https://ieeexplore.ieee.org/rss/TOC34.XML
+IEEE Transactions on Image Processing | https://ieeexplore.ieee.org/rss/TOC83.XML
+IEEE Transactions on Neural Networks and Learning Systems | https://ieeexplore.ieee.org/rss/TOC5962385.XML
+IEEE Transactions on Nanotechnology | https://ieeexplore.ieee.org/rss/TOC7729.XML
+IEEE Transactions on Aerospace and Electronic Systems | https://ieeexplore.ieee.org/rss/TOC7.XML
+
+# --- Elsevier (ScienceDirect, by ISSN) ---
+Mechatronics | https://rss.sciencedirect.com/publication/science/09574158
+Mechanism and Machine Theory | https://rss.sciencedirect.com/publication/science/0094114X
+Sensors and Actuators A: Physical | https://rss.sciencedirect.com/publication/science/09244247
+Sensors and Actuators B: Chemical | https://rss.sciencedirect.com/publication/science/09254005
+International Journal of Mechanical Sciences | https://rss.sciencedirect.com/publication/science/00207403
+International Journal of Engineering Science | https://rss.sciencedirect.com/publication/science/00207225
+Composite Structures | https://rss.sciencedirect.com/publication/science/02638223
+Materials and Design | https://rss.sciencedirect.com/publication/science/02641275
+Journal of Manufacturing Systems | https://rss.sciencedirect.com/publication/science/02786125
+Automatica | https://rss.sciencedirect.com/publication/science/00051098
+Control Engineering Practice | https://rss.sciencedirect.com/publication/science/09670661
+Neural Networks | https://rss.sciencedirect.com/publication/science/08936080
+Microelectronic Engineering | https://rss.sciencedirect.com/publication/science/01679317
+Polymer | https://rss.sciencedirect.com/publication/science/00323861
+Composites Science and Technology | https://rss.sciencedirect.com/publication/science/02663538
+Journal of Biomechanics | https://rss.sciencedirect.com/publication/science/00219290
+Gait & Posture | https://rss.sciencedirect.com/publication/science/09666362
+Progress in Aerospace Sciences | https://rss.sciencedirect.com/publication/science/03760421
+Computers & Fluids | https://rss.sciencedirect.com/publication/science/00457930
+
+# --- Wiley (by eISSN) ---
+Journal of Field Robotics (JFR) | https://onlinelibrary.wiley.com/feed/15564967/most-recent
+International Journal of Robust and Nonlinear Control | https://onlinelibrary.wiley.com/feed/10991239/most-recent
+Advanced Functional Materials | https://onlinelibrary.wiley.com/feed/16163028/most-recent
+Advanced Materials | https://onlinelibrary.wiley.com/feed/15214095/most-recent
+Advanced Intelligent Systems | https://onlinelibrary.wiley.com/feed/26404567/most-recent
+
+# --- ASME journals (now on Wiley) ---
+Journal of Mechanical Design | https://onlinelibrary.wiley.com/feed/15289001/most-recent
+Journal of Dynamic Systems, Measurement, and Control | https://onlinelibrary.wiley.com/feed/15289028/most-recent
+Journal of Vibration and Acoustics | https://onlinelibrary.wiley.com/feed/15288927/most-recent
+# these two Wiley feeds were still empty in Dec 2026; the ASME feeds only carry open-access articles
+Applied Mechanics Reviews | https://onlinelibrary.wiley.com/feed/23790407/most-recent
+Applied Mechanics Reviews | https://asmedigitalcollection.asme.org/rss/site_1000003/LatestOpenIssueArticles_1000002.xml
+Journal of Biomechanical Engineering | https://onlinelibrary.wiley.com/feed/15288951/most-recent
+Journal of Biomechanical Engineering | https://asmedigitalcollection.asme.org/rss/site_1000005/LatestOpenIssueArticles_1000003.xml
+
+# --- SAGE (OnlineFirst feeds) ---
+International Journal of Robotics Research (IJRR) | https://journals.sagepub.com/action/showFeed?ui=0&mi=ehikzz&ai=2b4&jc=ijr&type=axatoc&feed=rss
+Journal of Intelligent Material Systems and Structures | https://journals.sagepub.com/action/showFeed?ui=0&mi=ehikzz&ai=2b4&jc=jim&type=axatoc&feed=rss
+Proceedings of the Institution of Mechanical Engineers Part C | https://journals.sagepub.com/action/showFeed?ui=0&mi=ehikzz&ai=2b4&jc=pic&type=axatoc&feed=rss
+Journal of Mechanical Engineering Science | https://journals.sagepub.com/action/showFeed?ui=0&mi=ehikzz&ai=2b4&jc=pic&type=axatoc&feed=rss
+Proceedings of the Institution of Mechanical Engineers Part K | https://journals.sagepub.com/action/showFeed?ui=0&mi=ehikzz&ai=2b4&jc=pik&type=axatoc&feed=rss
+
+# --- IOP ---
+Smart Materials and Structures | https://iopscience.iop.org/journal/rss/0964-1726
+Journal of Micromechanics and Microengineering | https://iopscience.iop.org/journal/rss/0960-1317
+Nanotechnology | https://iopscience.iop.org/journal/rss/0957-4484
+Bioinspiration & Biomimetics | https://iopscience.iop.org/journal/rss/1748-3182
+
+# --- Cambridge ---
+Robotica | https://www.cambridge.org/core/rss/product/id/9D09B9EC51F7B2908BE018873570F515
+Journal of Fluid Mechanics | https://www.cambridge.org/core/rss/product/id/1F51BCFAA50101CAF5CB9A20F8DEA3E4
+Aeronautical Journal | https://www.cambridge.org/core/rss/product/id/A350EDB68D943A8789C4C21E37881764
+
+# --- AIAA / ASCE / Taylor & Francis (OnlineFirst feeds) ---
+Journal of Guidance, Control, and Dynamics | https://arc.aiaa.org/action/showFeed?type=axatoc&feed=rss&jc=jgcd
+AIAA Journal | https://arc.aiaa.org/action/showFeed?type=axatoc&feed=rss&jc=aiaaj
+Journal of Engineering Mechanics | https://ascelibrary.org/action/showFeed?type=etoc&feed=rss&jc=jenmdt
+Advanced Robotics | https://www.tandfonline.com/feed/rss/tadr
+
+# --- Multidisciplinary ---
+Nature | https://www.nature.com/nature.rss
+Nature Communications | https://www.nature.com/ncomms.rss
+Nature Machine Intelligence | https://www.nature.com/natmachintell.rss
+Science | https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science
+Science Robotics | https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=scirobotics
+Proceedings of the National Academy of Sciences (PNAS) | https://www.pnas.org/action/showFeed?type=etoc&feed=rss&jc=pnas
+PLOS ONE | https://journals.plos.org/plosone/feed/atom
+
+# --- Other single journals ---
+Frontiers in Robotics and AI | https://www.frontiersin.org/journals/robotics-and-ai/rss
+Mechanical Engineering Journal | https://www.jstage.jst.go.jp/AF05S010NewRssDld?btnaction=JT0041&sryCd=mej&rssLang=en
+# https fails with an SSL error on this host; http works
+Soft Matter | http://feeds.rsc.org/rss/sm
+Journal of Machine Learning Research (JMLR) | https://www.jmlr.org/jmlr.xml
+
+# --- Preprint servers (feeds only hold the latest daily announcement) ---
+# physics.mech-ph is not an arXiv category, so it is left out
+arXiv.org (cs.RO, cs.SY, physics.mech-ph, q-bio sections) | https://rss.arxiv.org/rss/cs.RO+cs.SY+q-bio
+arXiv (Cornell University) | https://rss.arxiv.org/rss/cs.RO+cs.SY+q-bio
+bioRxiv | http://connect.biorxiv.org/biorxiv_xml.php?subject=all
+
+# --- Journals with no usable feed (checked Dec 2026) ---
+# Springer (JavaScript bot challenge on every link.springer.com URL): Autonomous Robots, Biomedical Microdevices,
+#   International Journal of Computer Vision, Journal of Bionic Engineering, Biological Cybernetics,
+#   Experiments in Fluids, Meccanica, International Journal of Aeronautical and Space Sciences, Journal of Micro-Bio Robotics
+# ACS (403): ACS Nano, ACS Biomaterials Science & Engineering, ACS Applied Materials & Interfaces
+# Royal Society (403): Journal of The Royal Society Interface, Proceedings of the Royal Society A
+# Company of Biologists (403): Journal of Experimental Biology
+# AIP (403): Physics of Fluids
+# Emerald (403): Industrial Robot
+# Ingenta (403): Sensor Letters
+# Sage, formerly Mary Ann Liebert (feed 404): Soft Robotics
+# Wiley, formerly Hindawi (feed 404): Journal of Sensors
+# Begell House (no feed offered): International Journal of Fluid Mechanics Research
+# No journal found under this name (no Crossref match): Nature Biomimetics
+# Conferences, workshops and meetings publish no RSS feeds (their preprints often show up on arXiv)
