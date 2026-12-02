@@ -80,11 +80,12 @@ def load_venues(path: str) -> set:
 
 
 def build_query(phrases: list):
-    # unquoted on purpose: each word must appear somewhere in the title/abstract (stemmed, so
-    # "sensors" matches "sensor") instead of as an exact phrase, so more candidates come back
-    # for claude_screen.py to judge
+    # a paper matches if any comma-separated part matches (all of that part's words, stemmed, in
+    # the title/abstract). Requiring every part found ~1 relevant paper per 14 days across all
+    # keyword lines; with relevance sort, papers matching more parts still come first, and
+    # claude_screen.py drops the extra noise
 
-    return " AND ".join(phrases)
+    return " OR ".join(f"({phrase})" for phrase in phrases)
 
 
 def _fetch_works(filter_value: str, sort: str = "publication_date:desc"):

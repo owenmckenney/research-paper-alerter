@@ -25,8 +25,8 @@ fetch_papers_OA.requests.get = fake_get
 config.OPENALEX_API_KEY = "test-key"
 paper = fetch_papers_OA.search_openalex(["artificial hair sensor", "gust"], 7)[0]
 
-# phrases are sent unquoted, ranked by relevance, with the key and the larger cap
-assert sent[0]["filter"].startswith("title_and_abstract.search:artificial hair sensor AND gust,")
+# any part may match (OR), ranked by relevance, with the key and the larger cap
+assert sent[0]["filter"].startswith("title_and_abstract.search:(artificial hair sensor) OR (gust),")
 assert sent[0]["sort"] == "relevance_score:desc"
 assert sent[0]["Authorization"] == "Bearer test-key"
 assert "api_key" not in sent[0]
