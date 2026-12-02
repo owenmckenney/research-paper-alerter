@@ -17,5 +17,9 @@ EMAIL_TO=...
 OPENALEX_API_KEY=...
 
 # Claude API key for claude_screen.py. Without it, screening is skipped and every paper is emailed.
+# Create one in the Claude Console (https://platform.claude.com, API keys). A Claude Pro/Max
+# subscription can't be used here: API usage is billed per token, separately from the subscription.
 ANTHROPIC_API_KEY=...
 ```
+
+After pulling changes that touch `requirements.txt`, reinstall dependencies: `pip install -r requirements.txt`.
