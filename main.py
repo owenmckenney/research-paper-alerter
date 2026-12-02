@@ -1,6 +1,9 @@
 import sys
 import time
 
+import anthropic
+
+import claude_screen
 import config
 import fetch_papers_OA as fetch_papers
 import format_email
@@ -51,9 +54,16 @@ def main():
     unique_papers = fetch_papers.dedupe_papers(venue_matched_papers)
     print(f"{len(unique_papers)} unique paper(s) after dedup")
 
+    # an API outage shouldn't cost the whole digest: fall back to sending every paper
+    try:
+        screened_papers = claude_screen.screen_papers(unique_papers)
+    except anthropic.AnthropicError as error:
+        print(f"Claude screening failed, sending all {len(unique_papers)} unscreened paper(s): {error}")
+        screened_papers = unique_papers
+
     subject = format_email.build_subject()
     intro = format_email.build_intro()
-    paper_list_html = format_email.build_html(unique_papers)
+    paper_list_html = format_email.build_html(screened_papers)
     html_body = f"<p>{intro}</p>\n{paper_list_html}"
 
     send_email.send_email(subject, html_body)

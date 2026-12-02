@@ -80,23 +80,25 @@ def load_venues(path: str) -> set:
 
 
 def build_query(phrases: list):
-    quoted_phrases = []
+    # unquoted on purpose: each word must appear somewhere in the title/abstract (stemmed, so
+    # "sensors" matches "sensor") instead of as an exact phrase, so more candidates come back
+    # for claude_screen.py to judge
 
-    for phrase in phrases:
-        quoted_phrases.append(f'"{phrase}"')
-
-    return " AND ".join(quoted_phrases)
+    return " AND ".join(phrases)
 
 
-def _fetch_works(filter_value: str):
+def _fetch_works(filter_value: str, sort: str = "publication_date:desc"):
     params = {
         "filter": filter_value,
         "per_page": config.MAX_RESULTS_PER_KEYWORD,
-        "sort": "publication_date:desc",
+        "sort": sort,
     }
 
     if config.OPENALEX_MAILTO:
         params["mailto"] = config.OPENALEX_MAILTO
+
+    if config.OPENALEX_API_KEY:
+        params["api_key"] = config.OPENALEX_API_KEY
 
     response = None
 
@@ -135,6 +137,11 @@ def _fetch_works(filter_value: str):
 
         source = (work.get("primary_location") or {}).get("source") or {}
 
+        # OpenAlex stores abstracts as {word: [positions]}; rebuild the text for claude_screen.py
+        inverted_abstract = work.get("abstract_inverted_index") or {}
+        positioned_words = [(position, word) for word, positions in inverted_abstract.items() for position in positions]
+        abstract = " ".join(word for _position, word in sorted(positioned_words))
+
         paper = {
             "paperId": work.get("id"),
             "title": work.get("display_name"),
@@ -142,6 +149,7 @@ def _fetch_works(filter_value: str):
             "url": work.get("doi") or work.get("id"),
             "authors": authors,
             "venue": source.get("display_name"),
+            "abstract": abstract,
         }
         papers.append(paper)
 
@@ -155,7 +163,8 @@ def search_openalex(phrases: list, days_back: int):
     from_date = date.today() - timedelta(days=days_back)
     filter_value = f"title_and_abstract.search:{query},from_publication_date:{from_date.isoformat()}"
 
-    papers = _fetch_works(filter_value)
+    # the looser query matches more papers than the cap, so keep the best matches, not just the newest
+    papers = _fetch_works(filter_value, sort="relevance_score:desc")
 
     for paper in papers:
         paper["matched_keyword"] = label
