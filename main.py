@@ -1,8 +1,6 @@
 import sys
 import time
 
-import anthropic
-
 import claude_screen
 import config
 import fetch_papers_OA as fetch_papers
@@ -54,12 +52,8 @@ def main():
     unique_papers = fetch_papers.dedupe_papers(venue_matched_papers)
     print(f"{len(unique_papers)} unique paper(s) after dedup")
 
-    # an API outage shouldn't cost the whole digest: fall back to sending every paper
-    try:
-        screened_papers = claude_screen.screen_papers(unique_papers)
-    except anthropic.AnthropicError as error:
-        print(f"Claude screening failed, sending all {len(unique_papers)} unscreened paper(s): {error}")
-        screened_papers = unique_papers
+    # falls back to sending every paper if Claude Code is missing or fails
+    screened_papers = claude_screen.screen_papers(unique_papers)
 
     subject = format_email.build_subject()
     intro = format_email.build_intro()

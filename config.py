@@ -36,9 +36,6 @@ OPENALEX_MAILTO = os.environ.get("OPENALEX_MAILTO")
 # same IP (GitHub Actions runners included). Free keys: https://openalex.org/settings/api-key
 OPENALEX_API_KEY = os.environ.get("OPENALEX_API_KEY")
 
-# Claude API key for claude_screen.py; screening is skipped (all papers sent) when unset
-ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY")
-
 # email settings (used once send_email.py is built)
 SMTP_HOST = os.environ.get("SMTP_HOST")
 SMTP_PORT = os.environ.get("SMTP_PORT")

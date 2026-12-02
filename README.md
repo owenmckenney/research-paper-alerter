@@ -16,10 +16,13 @@ EMAIL_TO=...
 # https://openalex.org/settings/api-key
 OPENALEX_API_KEY=...
 
-# Claude API key for claude_screen.py. Without it, screening is skipped and every paper is emailed.
-# Create one in the Claude Console (https://platform.claude.com, API keys). A Claude Pro/Max
-# subscription can't be used here: API usage is billed per token, separately from the subscription.
-ANTHROPIC_API_KEY=...
 ```
 
-After pulling changes that touch `requirements.txt`, reinstall dependencies: `pip install -r requirements.txt`.
+## Claude screening
+
+`claude_screen.py` runs Claude Code (`claude -p`, Sonnet) on your Claude subscription to drop off-topic papers before the email goes out. If Claude Code is missing or fails, every paper is emailed instead.
+
+- **Locally:** nothing to set up if `claude` is installed and logged in.
+- **GitHub Actions:** run `claude setup-token` on your machine, then add the token it prints as a repository secret named `CLAUDE_CODE_OAUTH_TOKEN`. The workflow installs Claude Code itself. The token lasts a year and is tied to your subscription, so keep it private.
+
+Don't also set `ANTHROPIC_API_KEY` in the workflow: Claude Code prefers an API key when one is present and would bill the API instead of your subscription.

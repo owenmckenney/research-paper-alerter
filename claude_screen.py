@@ -1,13 +1,17 @@
 import json
-
-import anthropic
+import shutil
+import subprocess
 
 import config
 
-MODEL = "claude-sonnet-5-5"
+# Claude Code alias for the latest Sonnet; runs on your Claude subscription, not API billing
+MODEL = "sonnet"
 
-# papers per request, so each reply stays well under max_tokens
+# papers per Claude Code run
 BATCH_SIZE = 40
+
+# a run that takes longer than this counts as failed
+TIMEOUT_SECONDS = 600
 
 VERDICT_SCHEMA = {
     "type": "object",
@@ -31,7 +35,7 @@ VERDICT_SCHEMA = {
 }
 
 
-def build_system_prompt() -> str:
+def build_instructions() -> str:
     with open(config.KEYWORDS_FILE, "r", encoding="utf-8") as f:
         keywords = f.read()
 
@@ -52,21 +56,32 @@ Authors they follow (name, then ORCID if known):
 {authors}
 </authors>
 
-You will get a JSON list of papers. Return a verdict for every paper by its index, with a one-sentence reason."""
+The papers follow as a JSON list. Return a verdict for every paper by its index, with a one-sentence reason."""
 
 
-def screen_papers(papers: list[dict], client: anthropic.Anthropic | None = None) -> list[dict]:
+def screen_papers(papers: list[dict]) -> list[dict]:
     if not papers:
         return papers
 
-    if client is None:
-        if not config.ANTHROPIC_API_KEY:
-            print("ANTHROPIC_API_KEY not set, skipping Claude screening")
-            return papers
+    claude = shutil.which("claude")
 
-        client = anthropic.Anthropic(api_key=config.ANTHROPIC_API_KEY)
+    if claude is None:
+        print("Claude Code (claude) not found on PATH, skipping screening")
 
-    system_prompt = build_system_prompt()
+        return papers
+
+    instructions = build_instructions()
+    command = [
+        claude, "-p", "Screen the papers in the input, following the instructions at its top.",
+        "--model", MODEL,
+        "--effort", "medium",
+        "--output-format", "json",
+        "--json-schema", json.dumps(VERDICT_SCHEMA),
+        # a pure judging job: no tools, and none of your CLAUDE.md, hooks, plugins or MCP servers
+        "--tools", "",
+        "--safe-mode",
+        "--no-session-persistence",
+    ]
     kept = []
 
     for start in range(0, len(papers), BATCH_SIZE):
@@ -83,33 +98,30 @@ def screen_papers(papers: list[dict], client: anthropic.Anthropic | None = None)
                 "found_by": paper.get("matched_keyword"),
             })
 
-        print(f"screening papers {start + 1}-{start + len(batch)} of {len(papers)} with {MODEL}")
-        response = client.beta.messages.create(
-            model=MODEL,
-            max_tokens=16000,
-            # if Sonnet declines a request, the API reruns it on a fallback model instead of failing
-            betas=["server-side-fallback-2026-07-01"],
-            fallbacks="default",
-            # the system prompt is identical for every batch, so later batches read it from cache
-            system=[{"type": "text", "text": system_prompt, "cache_control": {"type": "ephemeral"}}],
-            output_config={
-                "effort": "medium",
-                "format": {"type": "json_schema", "schema": VERDICT_SCHEMA},
-            },
-            messages=[{"role": "user", "content": json.dumps(candidates, ensure_ascii=False)}],
-        )
+        print(f"screening papers {start + 1}-{start + len(batch)} of {len(papers)} with Claude Code ({MODEL})")
+        prompt_input = instructions + "\n\n" + json.dumps(candidates, ensure_ascii=False)
 
-        # a refusal or cut-off reply has no usable verdicts: keep the batch rather than lose papers
-        if response.stop_reason != "end_turn":
-            print(f"  Claude stopped with '{response.stop_reason}', keeping these {len(batch)} paper(s) unscreened")
-            kept.extend(batch)
-            continue
+        try:
+            run = subprocess.run(command, input=prompt_input, capture_output=True, text=True, encoding="utf-8", timeout=TIMEOUT_SECONDS)
+            output = json.loads(run.stdout)
+        except subprocess.TimeoutExpired:
+            output = {"result": f"timed out after {TIMEOUT_SECONDS}s"}
+        except json.JSONDecodeError:
+            output = {"result": run.stderr or run.stdout}
 
-        text = next(block.text for block in response.content if block.type == "text")
-        verdicts = {verdict["index"]: verdict for verdict in json.loads(text)["papers"]}
+        verdicts = output.get("structured_output")
+
+        # not logged in, usage limit, timeout: the next batch would fail the same way, so stop
+        # screening and keep the rest rather than lose papers
+        if verdicts is None:
+            print(f"  Claude Code failed ({str(output.get('result'))[:300]}), keeping the remaining {len(papers) - start} paper(s) unscreened")
+            kept.extend(papers[start:])
+            break
+
+        verdicts_by_index = {verdict["index"]: verdict for verdict in verdicts["papers"]}
 
         for index, paper in enumerate(batch):
-            verdict = verdicts.get(index)
+            verdict = verdicts_by_index.get(index)
 
             # a paper Claude skipped is kept, for the same reason
             if verdict is None or verdict["keep"]:

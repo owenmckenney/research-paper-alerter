@@ -17,6 +17,12 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      # Claude Code screens the papers (claude_screen.py), logged in with your subscription token
+      - name: Install Claude Code
+        run: |
+          curl -fsSL https://claude.ai/install.sh | bash
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+
       - run: python main.py
         env:
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
@@ -26,5 +32,5 @@ jobs:
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
           OPENALEX_MAILTO: ${{ secrets.OPENALEX_MAILTO }}
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           S2_API_KEY: ${{ secrets.S2_API_KEY }}
