@@ -1,20 +1,151 @@
-Bio-inspired, flow sensing
-Biomimetic, flow sensing
-Reinforcement learning, flow control
-Flow field reconstruction
-UAV, flow sensing
-Aerial robot, flow sensing
-Underwater robot, turbulent flow
-Microswimmer, turbulent flow
-Physics-informed neural networks, fluid mechanics
-Physics-informed neural networks, flow reconstruction
-Physics-informed neural networks, sparse sensor measurements
-Whisker-inspired sensors
-Bio-inspired, flow control
-Feather-inspired, flow control
-Hydrodynamic sensing
-Hydrodynamic perception
-Machine learning for fluid dynamics
-Artificial lateral line systems
-Gust and wind estimation
-Aerodynamic stall and flow separation
+# KEYWORDS / PHRASES / COMBINATIONS
+# Generated from 102 unique papers in Zotero storage (see papers_titles_abstracts.txt)
+# Format: one search query per line. Commas = combined query.
+
+=== Core cross-cutting combinations (overall research profile) ===
+bioinspired flow sensing, flight control
+distributed flow sensing, gust rejection, small UAV
+fly-by-feel, machine learning, aerodynamic state estimation
+sparse sensor measurements, flow field reconstruction, real-time
+onboard airflow sensing, wind estimation, multirotor
+flow sensing, reinforcement learning, flight control
+bird-inspired flight, gust mitigation, morphing wing
+physics-informed machine learning, sparse sensors, aerodynamics
+hydrodynamic sensing, underwater robot navigation
+data-driven modeling, unsteady aerodynamics, control
+
+=== Bioinspired flow sensors (hardware) ===
+artificial hair sensor
+artificial hair flow sensor array
+biomimetic hair-flow sensor, MEMS
+artificial hair sensor, flow separation detection, airfoil
+CNT hair sensors, neural network, aerodynamic parameters
+whisker-inspired sensor, airflow sensing, drone
+whisker-inspired sensor, hydrodynamic sensing, harbor seal
+whisker sensor array, contact and airflow sensing
+flow shadowing, whisker sensor array, flow direction
+asymmetric whisker sensor, directional airflow
+calorimetric flow sensor, flexible, flight parameters
+thermal anemometer, distributed, airflow odometry
+hot-wire flow sensor, UAV, gust estimation
+triboelectric airflow sensor, flapping-wing aircraft
+soft airflow sensor, ionogel, 3D printed
+soft material airspeed sensor, micro air vehicle
+flexible sensing skin, morphing aircraft
+flexible sensing patch, pressure-velocity fusion
+differential pressure sensor, hydrodynamic perception
+avian wing mechanoreceptors, feather airflow sensing
+
+=== Fly-by-feel / distributed sensing on aircraft ===
+fly-by-feel
+flight-by-feel, distributed sensor arrays
+angle of attack and sideslip estimation, flow sensors
+aerodynamic state and loads estimation, distributed pressure sensing
+surface turbulence mapping, stall detection, flexible electronics
+embodied perception, flapping-wing robot, feather-inspired sensing
+multifunctional flying perception, sensing skin, neuromorphic
+wing strain sensing, flapping-wing drone, reinforcement learning
+
+=== Wind / gust sensing and rejection on drones ===
+wind estimation, multirotor, airflow sensors
+gust rejection, small uncrewed aerial vehicle
+gust rejection, morphing wing, deep learning, reduced sensors
+wind field inference, sparse in situ measurements, aerial robot
+airflow, drag and interaction estimation, unscented Kalman filter, MAV
+downwash detection, quadrotor, onboard flow sensing
+airflow odometry, GPS-denied, micro aerial vehicle
+disturbance compensation, distributed sensing, robot motion control
+
+=== Gust aerodynamics and unsteady flows ===
+discrete gust encounter, large flow disturbances, air vehicles
+gust loads on aircraft
+reduced-order modeling, gust response
+gust generation, pitching and plunging airfoil
+aeroelastic response, gust, 2D lifting surface, Wagner function
+leading-edge vortex suppression, plunging airfoil
+gust-airfoil interaction, sparse pressure measurements, lift estimation
+strongly disturbed unsteady aerodynamic flows, control
+low Reynolds number flight, aerodynamic performance
+
+=== Bird-inspired flight and morphing ===
+covert feathers, passive flap, flow control
+covert-inspired flaps, stall mitigation, high angle of attack
+feather-inspired flow control, flight envelope
+passively deployable flap, fluid-structure interaction, lift enhancement
+bird wing, gust rejection, preflex, suspension
+gust mitigation, birds vs small UAVs
+avian wing morphing, joint-driven, flight control
+morphing wings, gliding, swifts
+hinged wings, upward gusts
+bioinspired wingtip devices
+bird-inspired robotics, smart aerospace materials
+soaring robot, active morphological control, embodied intelligence
+aerial and aquatic bioinspired flow control strategies
+
+=== Underwater hydrodynamic sensing and navigation ===
+artificial lateral line
+artificial lateral line, source localization, sensor fusion
+artificial lateral line, state estimation, underwater robot
+hydrodynamic object recognition, pressure sensing
+bioinspired flow sensor, underwater robot, motion estimation, flow structure
+fish-inspired tracking, turbulent plumes, AUV
+flow-based navigation, unsteady underwater environments
+optimal sensor placement, artificial swimmers
+pressure field reconstruction, swimming fish, PINN
+
+=== Flow field reconstruction from sparse measurements ===
+flow field reconstruction, sparse sensors
+flow reconstruction, limited measurements, sparse representation
+shallow neural network, flow reconstruction, limited sensors
+state estimation, limited sensors, deep learning
+3D turbulent flow reconstruction, sparse noisy planar measurements
+real-time 3D hydrodynamic field reconstruction, machine learning
+operator learning, flow reconstruction, transformer
+super-resolution, denoising, physics-informed CNN
+low-order flow reconstruction, uncertainty quantification, gust
+sensor placement optimization, flow reconstruction
+sensor placement policy learning, reinforcement learning, flow field
+Voronoi, physics-informed neural network, sensor placement
+indoor airflow reconstruction, PINN
+
+=== Physics-informed machine learning ===
+physics-informed neural networks
+physics-informed neural networks, fluid mechanics
+physics-informed neural networks, sparse or incomplete data, flow reconstruction
+PINNs, PIKANs, Kolmogorov-Arnold networks
+scientific machine learning, Navier-Stokes
+
+=== Reinforcement learning in fluids ===
+reinforcement learning, navigation, turbulent flow
+Zermelo's problem, reinforcement learning
+point-to-point navigation, vortical flow fields
+microswimmers, path planning, turbulence, reinforcement learning
+smart active particles, flow navigation
+collective swimming, vortex harnessing, deep reinforcement learning
+deep reinforcement learning, CFD, OpenFOAM
+model-based reinforcement learning, flow control
+SINDy-RL, interpretable reinforcement learning
+experience replay, off-policy deep RL
+
+=== Data-driven dynamics and system identification ===
+sparse identification of nonlinear dynamics, SINDy
+SINDy, model predictive control, low data
+data-driven discovery, governing equations, autoencoder
+Koopman operator, deep learning, linear embeddings
+Langevin regression, stochastic modeling
+
+=== Sequence models / neural architectures ===
+recurrent neural networks, sequence learning
+spiking neural networks, robot control
+multisensory neural network, crossmodal integration
+
+=== Signal processing ===
+total variation regularization, noise removal
+numerical differentiation, noisy data, total variation
+
+=== Small-scale and interfacial locomotion ===
+SurferBot, wave-propelled, vibrobot
+capillary surfers, fluid interface, self-propulsion
+interfacial flight, insect-scale robot
+microfliers, wind-dispersed seeds
+origami microfliers, shape-changing, battery-free

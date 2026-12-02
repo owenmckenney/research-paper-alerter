@@ -20,7 +20,8 @@ def load_keywords(path: str):
         for line in f:
             line = line.strip()
 
-            if line == "" or line.startswith("#"):
+            # skip blanks, comments, and "=== Section ===" headers
+            if line == "" or line.startswith(("#", "===")):
                 continue
 
             raw_phrases = line.split(",")
