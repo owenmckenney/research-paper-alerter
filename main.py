@@ -13,6 +13,9 @@ SECONDS_BETWEEN_KEYWORDS = 3
 
 
 def main():
+    # without a key, a run gets only the shared 1,000-credit daily budget and fails about 100 searches in
+    print(f"OpenAlex API key: {'set' if config.OPENALEX_API_KEY else 'NOT SET'}")
+
     keyword_groups = fetch_papers.load_keywords(config.KEYWORDS_FILE)
     print(f"loaded {len(keyword_groups)} keyword line(s)")
 

@@ -112,6 +112,12 @@ def _fetch_works(filter_value: str, sort: str = "publication_date:desc"):
         if response.status_code == 429:
             retry_after = response.headers.get("Retry-After")
 
+            # a wait this long means the daily budget is spent (it resets at midnight UTC), not a
+            # per-second limit, so retrying would only burn minutes before failing anyway
+            if retry_after and int(retry_after) > MAX_WAIT_SECONDS:
+                key_note = "with an API key" if config.OPENALEX_API_KEY else "WITHOUT an API key (is the OPENALEX_API_KEY secret set?)"
+                raise RuntimeError(f"OpenAlex daily budget used up; requests were sent {key_note}. Resets in {int(retry_after) // 60} min. Response: {response.text[:300]}")
+
             if retry_after:
                 wait_seconds = min(int(retry_after), MAX_WAIT_SECONDS)
             else:

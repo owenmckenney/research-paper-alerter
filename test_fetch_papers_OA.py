@@ -39,4 +39,15 @@ assert paper["matched_keyword"] == "artificial hair sensor, gust"
 fetch_papers_OA.search_by_author("Aimy Wissa", "0000-0002-8468-511X", 7)
 assert sent[1]["sort"] == "publication_date:desc"
 
+# a spent daily budget (long Retry-After) fails at once, without sleeping, and says whether a key was sent
+fetch_papers_OA.requests.get = lambda url, params, headers, timeout: SimpleNamespace(status_code=429, headers={"Retry-After": "3600"}, text='{"reason": "daily_budget"}')
+fetch_papers_OA.time.sleep = lambda seconds: (_ for _ in ()).throw(AssertionError("should not sleep"))
+config.OPENALEX_API_KEY = None
+
+try:
+    fetch_papers_OA.search_openalex(["gust"], 7)
+    raise AssertionError("expected a failure")
+except RuntimeError as error:
+    assert "WITHOUT an API key" in str(error) and "daily_budget" in str(error)
+
 print("ok")
