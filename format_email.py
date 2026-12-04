@@ -31,7 +31,8 @@ def build_html(papers: list):
     for paper in papers:
         title = paper.get("title")
         url = paper.get("url")
-        keywords = paper.get("matched_keyword")
-        items.append(f'<li style="margin-bottom: 1em">{title}<br>&nbsp;&nbsp;&nbsp;&nbsp;{url}&nbsp;&nbsp;&nbsp;&nbsp;<b>({keywords})</b></li>')
+        # "Zotero bucket: keyword lines that match", either part may be missing
+        label = ": ".join(part for part in (paper.get("bucket"), paper.get("matched_keyword")) if part)
+        items.append(f'<li style="margin-bottom: 1em">{title}<br>&nbsp;&nbsp;&nbsp;&nbsp;{url}&nbsp;&nbsp;&nbsp;&nbsp;<b>({label})</b></li>')
 
     return "<ol>\n" + "\n".join(items) + "\n</ol>"

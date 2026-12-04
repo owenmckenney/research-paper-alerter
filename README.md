@@ -20,7 +20,13 @@ OPENALEX_API_KEY=...
 
 ## Claude screening
 
-`claude_screen.py` runs Claude Code (`claude -p`, Sonnet) on your Claude subscription to drop off-topic papers before the email goes out. If Claude Code is missing or fails, every paper is emailed instead.
+`claude_screen.py` runs Claude Code (`claude -p`, Sonnet) on your Claude subscription to drop off-topic papers before the email goes out. A paper is emailed only if it fits one of your Zotero collections ("buckets"), and its label in the email shows that bucket plus only the keyword lines that genuinely describe it. If Claude Code is missing or fails, every paper is emailed instead, marked `UNSCREENED`.
+
+The buckets live in `zotero_buckets.txt`, so GitHub Actions can read them. After you add papers to Zotero or reorganize its collections, refresh that file and commit it:
+
+```
+python export_zotero_buckets.py
+```
 
 - **Locally:** nothing to set up if `claude` is installed and logged in.
 - **GitHub Actions:** run `claude setup-token` on your machine, then add the token it prints as a repository secret named `CLAUDE_CODE_OAUTH_TOKEN`. The workflow installs Claude Code itself. The token lasts a year and is tied to your subscription, so keep it private.

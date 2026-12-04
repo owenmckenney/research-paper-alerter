@@ -19,6 +19,9 @@ AUTHORS_FILE = "authors.txt"
 # file listing accepted publication venues, one per line
 VENUES_FILE = "paper_venues.txt"
 
+# Zotero collections and their paper titles, exported by export_zotero_buckets.py; a paper must fit one to be emailed
+BUCKETS_FILE = "zotero_buckets.txt"
+
 # file mapping each venue to its RSS feed URL (used by fetch_papers_RSS.py)
 FEEDS_FILE = "venue_feeds.txt"
 
